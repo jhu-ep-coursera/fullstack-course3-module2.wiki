@@ -1,5 +1,6 @@
-# Frequently Asked Questions (FAQs) - Course 3 Module 1
-If you have have a general question that is not specific to the Module 1 content, it may have already been answered [here](https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Home/).
+# Frequently Asked Questions (FAQs) - Course 3 Module 2
+If you have have a general question that is not specific to the Module 2 content, it may have already been answered [here](https://github.com/jhu-ep-coursera/fullstack-course1-module1/wiki/Home/).
+Course 3 Module 1 FAQs are [here](https://github.com/jhu-ep-coursera/fullstack-course3-module1/wiki)
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
